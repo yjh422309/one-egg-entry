@@ -1,7 +1,15 @@
 import os
 import shutil
 
-ASSET = os.path.join(os.path.dirname(os.path.abspath(__file__)), "breakfast.jpg")
+def _asset_path():
+    here = os.path.dirname(os.path.abspath(__file__))
+    for cand in (os.path.join(here, "breakfast.jpg"), os.path.join(os.getcwd(), "breakfast.jpg")):
+        if os.path.exists(cand):
+            return cand
+    return os.path.join(here, "breakfast.jpg")
+
+
+ASSET = _asset_path()
 
 
 def main():

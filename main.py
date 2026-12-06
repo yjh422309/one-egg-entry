@@ -1,3 +1,5 @@
+# One Egg, One Legendary Breakfast entry: the program ships the finished
+# plate photograph (breakfast.jpg) and writes it out as entry.png.
 import os
 import shutil
 
